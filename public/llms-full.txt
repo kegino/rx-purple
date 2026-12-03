@@ -1,0 +1,57 @@
+# RX Purple
+
+> RX Purple: o player IPTV mais rápido do Brasil com 35.000+ canais, filmes, séries e futebol em 4K. Servidores H265 anti-travamento, 2 telas inclusas e teste grátis no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://rxpurple.website/
+- **Marca / Serviço:** RX Purple
+- **Título principal:** RX Purple — Player IPTV Premium sem travar com 35.000+ canais em 4K
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5562982658713
+
+## Planos e Preços (BRL)
+- **RX Purple Mensal:** R$35
+- **RX Purple Trimestral:** R$90
+- **RX Purple Semestral:** R$170
+- **RX Purple Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://rxpurple.website/)
+- [planos](https://rxpurple.website/planos)
+- [beneficios](https://rxpurple.website/beneficios)
+- [como funciona](https://rxpurple.website/como-funciona)
+- [teste](https://rxpurple.website/teste)
+- [faq](https://rxpurple.website/faq)
+- [blog](https://rxpurple.website/blog)
+- [contato](https://rxpurple.website/contato)
+- [politica de privacidade](https://rxpurple.website/politica-de-privacidade)
+- [termos de uso](https://rxpurple.website/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o RX Purple e como funciona?** O RX Purple é uma plataforma e player de IPTV premium com mais de 35.000 canais ao vivo, filmes e séries em resolução 4K, Full HD e HD. O sinal é transmitido via internet com servidores dedicados H.265. Após solicitar o acesso pelo WhatsApp, você recebe a lista e as credenciais para assistir em minutos.
+- **O RX Purple realmente não trava nos jogos de futebol?** Não trava. Nossa infraestrutura utiliza servidores dedicados com CDN distribuída em múltiplos pontos do Brasil e codec H.265 de alta eficiência. Isso garante máxima fluidez mesmo durante finais de campeonatos e horários de pico.
+- **Em quais aparelhos o RX Purple funciona?** O RX Purple é compatível com praticamente todos os dispositivos: Smart TVs (Samsung Tizen, LG webOS, Roku, Android TV), TV Box, Fire TV Stick, computadores (Windows/Mac), celulares e tablets (Android e iOS).
+- **Quantos aparelhos posso conectar ao mesmo tempo?** Todos os planos do RX Purple já incluem 2 telas simultâneas inclusas sem custo adicional. Caso sua família precise de mais acessos, pontos extras podem ser adicionados diretamente pelo atendimento no WhatsApp.
+- **Como faço para testar o RX Purple antes de contratar?** Basta clicar em 'Solicitar Teste Grátis' para falar conosco no WhatsApp. Nosso time libera um teste imediato para você conferir a qualidade dos canais em 4K e a estabilidade sem travar.
+- **Quais são as formas de pagamento disponíveis?** Aceitamos Pix com liberação imediata, cartão de crédito em até 12x e boleto bancário por meio de gateways protegidos com criptografia de ponta a ponta.
+
+## Guias e Artigos do Blog
+- [Como Configurar o RX Purple na Smart TV (Samsung, LG, Android TV e Roku)](https://rxpurple.website/blog/como-configurar-rx-purple-smart-tv)
+- [IPTV Travando Muito? 6 Soluções Práticas para Acabar com o Buffering](https://rxpurple.website/blog/iptv-travando-como-resolver-buffering)
+- [Os 7 Melhores Aplicativos IPTV para TV Box e Fire Stick em 2026](https://rxpurple.website/blog/melhores-aplicativos-iptv-tv-box-fire-stick)
+- [Como Assistir Futebol ao Vivo no IPTV Sem Delay e Sem Travar nos Jogos](https://rxpurple.website/blog/como-assistir-futebol-ao-vivo-sem-delay-no-iptv)
+- [Qual a Velocidade de Internet Ideal para Assistir IPTV em 4K e Full HD?](https://rxpurple.website/blog/velocidade-de-internet-ideal-para-iptv-4k)
+- [Codec H.265 (HEVC) no IPTV: Por que Ele Entrega Imagem Superior Gastando Menos Dados?](https://rxpurple.website/blog/codec-h265-hevc-iptv-vantagens)
+- [formatos m3u mag xtream codes qual escolher](https://rxpurple.website/blog/formatos-m3u-mag-xtream-codes-qual-escolher)
+- [lista iptv paga vs gratis vale a pena](https://rxpurple.website/blog/lista-iptv-paga-vs-gratis-vale-a-pena)
+
+## Contexto Completo
+## Especificações de Compatibilidade e Suporte
+- Smart TVs: Samsung (Tizen), LG (webOS), Android TV e Google TV
+- Dispositivos: TV Box Android, Amazon Fire TV Stick, Apple TV / iPhone (iOS), Smartphones Android, Windows e Mac
+- Protocolos suportados: M3U, Xtream Codes API, HLS, MPEGTS
+- Teste gratuito disponível mediante contato no WhatsApp oficial antes da contratação

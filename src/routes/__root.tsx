@@ -110,6 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "alternate", type: "text/plain", title: "LLMs Context", href: "/llms.txt" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32.png" },
@@ -119,6 +120,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "alternate", type: "application/rss+xml", title: "RX Purple — Blog", href: "/rss.xml" },
     ],
     scripts: [
+      { type: "application/ld+json", children: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"RX Purple — Player IPTV Premium sem travar com 35.000+ canais em 4K\",\"description\":\"RX Purple: o player IPTV mais rápido do Brasil com 35.000+ canais, filmes, séries e futebol em 4K. Servidores H265 anti-travamento, 2 telas inclusas e teste grátis no WhatsApp.\",\"url\":\"https://rxpurple.website/\",\"inLanguage\":\"pt-BR\",\"about\":{\"@type\":\"Thing\",\"name\":\"RX Purple\",\"description\":\"RX Purple: o player IPTV mais rápido do Brasil com 35.000+ canais, filmes, séries e futebol em 4K. Servidores H265 anti-travamento, 2 telas inclusas e teste grátis no WhatsApp.\"},\"speakable\":{\"@type\":\"SpeakableSpecification\",\"cssSelector\":[\"h1\",\"h2\",\"main p\"]}}" },
       { type: "application/ld+json", children: JSON.stringify(orgSchema) },
       { type: "application/ld+json", children: JSON.stringify(siteSchema) },
     ],
