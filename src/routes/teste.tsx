@@ -4,6 +4,7 @@ import { pageMeta, SITE_URL } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Teste RX Purple Grátis — Peça seu Acesso Imediato no WhatsApp";
 const DESCRIPTION =
@@ -65,7 +66,7 @@ function TestePage() {
 
             <div className="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-center gap-4">
               <WhatsAppButton keyword="Teste Grátis RX Purple Página" label="Solicitar Teste Imediato no WhatsApp" variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword="Assinatura Direta RX Purple" label="Ver Planos e Assinar" variant="primary" size="lg" />
+              <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura Direta RX Purple" label="Ver Planos e Assinar" variant="primary" size="lg" />
             </div>
           </div>
         </div>

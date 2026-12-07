@@ -1,6 +1,7 @@
 import { Star } from "lucide-react";
 import heroBg from "@/assets/hero-bg.webp";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 export function Hero() {
   return (
@@ -49,6 +50,7 @@ export function Hero() {
             className="w-full sm:w-auto"
           />
           <WhatsAppButton
+          href={CHECKOUT_URL}
             keyword="Assinatura RX Purple"
             label="Assinar Agora"
             variant="primary"
